@@ -3,7 +3,10 @@ FROM rockylinux:10
 RUN yum -y install gcc-c++ make git libicu-devel rpmdevtools
 
 # Install node
-RUN yum -y module install nodejs:20
+RUN yum -y install nodejs24 nodejs24-npm && \
+    ln -s node-24 /usr/bin/node && \
+    ln -s npm-24 /usr/bin/npm && \
+    ln -s npx-24 /usr/bin/npx
 
 # Install python3 for gyp
 RUN yum -y install python3

@@ -5,7 +5,7 @@ RUN yum -y install gcc-c++ make git libicu-devel rpmdevtools
 RUN yum -y install systemd-rpm-macros
 
 # Install node
-RUN yum -y module install nodejs:20
+RUN yum -y module install nodejs:24
 RUN node --version
 
 # Install python3 for gyp
