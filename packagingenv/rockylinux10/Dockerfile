@@ -2,6 +2,8 @@ FROM rockylinux:10
 
 RUN yum -y install gcc-c++ make git libicu-devel rpmdevtools
 
+RUN yum -y install systemd-rpm-macros
+
 # Install node
 RUN yum -y install nodejs24 nodejs24-npm && \
     ln -s node-24 /usr/bin/node && \
